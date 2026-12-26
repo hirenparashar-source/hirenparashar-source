@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hiren Parashar
 
-<!--
-**hirenparashar-source/hirenparashar-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS (AI & ML) undergrad working on machine learning foundations, clean data pipelines, and web development.
 
-Here are some ideas to get you started:
+#### Current Focus
+- Tabular ML workflows in Python — EDA, leakage-free preprocessing, feature engineering, and baseline models
+- Data Structures & Algorithms in Java
+- Frontend fundamentals with HTML, CSS, and JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Stack
+- **Languages:** Python, Java, C/C++, SQL, JavaScript
+- **Data & ML:** Pandas, NumPy, Matplotlib, Seaborn *(add Scikit-learn if you're using it for pipelines)*
+- **Web & Tools:** HTML, CSS, Git, GitHub
+
+#### Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/hiren-parashar/)
